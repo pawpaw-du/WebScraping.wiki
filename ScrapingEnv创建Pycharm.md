@@ -11,4 +11,5 @@ Package    Version
 pip        10.0.0
 setuptools 39.0.1
 wheel      0.31.0
+## 5.安装pip install beautifulsoup4
 
